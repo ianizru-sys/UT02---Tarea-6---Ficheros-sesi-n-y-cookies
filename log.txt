@@ -1,0 +1,40 @@
+[2026-11-26 17:26:14] Usuario: david | Acción: Login correcto | Datos: Intento de login con usuario: david
+[2026-11-26 17:26:14] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:26:27] Usuario: david | Acción: Uso de calculadora_basica.php | Datos: Nums: 5 y 5, Op: restar
+[2026-11-26 17:26:45] Usuario: david | Acción: Uso de calculadora_cientifica.php | Datos: Op: potencia, Nums: 9, 2
+[2026-11-26 17:27:01] Usuario: david | Acción: Uso de edad.php | Datos: Edad: 15
+[2026-11-26 17:27:06] Usuario: david | Acción: Uso de edad.php | Datos: Edad: 19
+[2026-11-26 17:27:13] Usuario: david | Acción: Uso de secuencia.php | Datos: Límite: 10
+[2026-11-26 17:27:26] Usuario: david | Acción: Cambio de contraseña
+[2026-11-26 17:27:29] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:27:30] Usuario: david | Acción: Cierre de sesión
+[2026-11-26 17:27:36] Usuario: david | Acción: Login FALLIDO | Datos: Intento de login con usuario: david
+[2026-11-26 17:27:42] Usuario: david | Acción: Login correcto | Datos: Intento de login con usuario: david
+[2026-11-26 17:27:42] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:27:46] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:27:47] Usuario: david | Acción: Cierre de sesión
+[2026-11-26 17:27:57] Usuario: Admin | Acción: Login correcto | Datos: Intento de login con usuario: Admin
+[2026-11-26 17:27:57] Usuario: Admin | Acción: Ha visitado index.php
+[2026-11-26 17:27:59] Usuario: Admin | Acción: Ha consultado el log
+[2026-11-26 17:32:13] Usuario: david | Acción: Login correcto | Datos: Intento de login con usuario: david
+[2026-11-26 17:32:13] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:32:51] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:33:15] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:34:06] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:34:22] Usuario: david | Acción: Uso de calculadora_cientifica.php | Datos: Op: raiz, Nums: 9, 0
+[2026-11-26 17:34:36] Usuario: david | Acción: Uso de edad.php | Datos: Edad: 12
+[2026-11-26 17:34:40] Usuario: david | Acción: Uso de edad.php | Datos: Edad: 18
+[2026-11-26 17:34:43] Usuario: david | Acción: Uso de edad.php | Datos: Edad: 120
+[2026-11-26 17:34:54] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:35:08] Usuario: david | Acción: Uso de secuencia.php | Datos: Límite: 6
+[2026-11-26 17:35:41] Usuario: david | Acción: Ha visitado index.php
+[2026-11-26 17:35:42] Usuario: david | Acción: Cierre de sesión
+[2026-11-26 17:35:53] Usuario: Admin | Acción: Login correcto | Datos: Intento de login con usuario: Admin
+[2026-11-26 17:35:53] Usuario: Admin | Acción: Ha visitado index.php
+[2026-11-26 17:35:56] Usuario: Admin | Acción: Ha consultado el log
+[2026-11-26 17:36:49] Usuario: Admin | Acción: Ha visitado index.php
+[2026-11-26 17:36:51] Usuario: Admin | Acción: Cierre de sesión
+[2026-11-26 17:37:13] Usuario: Admin | Acción: Login correcto | Datos: Intento de login con usuario: Admin
+[2026-11-26 17:37:13] Usuario: Admin | Acción: Ha visitado index.php
+[2026-11-26 17:37:52] Usuario: Admin | Acción: Ha visitado index.php
+[2026-11-26 17:37:55] Usuario: Admin | Acción: Cierre de sesión
