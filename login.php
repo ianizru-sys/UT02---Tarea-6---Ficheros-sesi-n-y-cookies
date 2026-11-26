@@ -30,16 +30,19 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 }
 ?>
 <!DOCTYPE html>
-<html lang="es">
+<html>
 <head><meta charset="UTF-8"><title>Login</title><link rel="stylesheet" href="style.css"></head>
 <body>
-    <?php mostrarCabecera(); ?>
-    <h1>Iniciar Sesión</h1>
-    <?php if ($error) echo "<p style='color:red'>$error</p>"; ?>
-    <form method="POST">
-        <label>Usuario: <input type="text" name="usuario" required></label><br><br>
-        <label>Contraseña: <input type="password" name="password" required></label><br><br>
-        <button type="submit">Entrar</button>
-    </form>
+    <div class="contenedor">
+        <h2>Iniciar Sesión</h2>
+        <?php if ($error) echo "<p style='color:red'>$error</p>"; ?>
+        <form method="POST">
+            <label>Usuario:</label><br>
+            <input type="text" name="usuario" required><br><br>
+            <label>Contraseña:</label><br>
+            <input type="password" name="password" required><br><br>
+            <button type="submit">Entrar</button>
+        </form>
+    </div>
 </body>
 </html>

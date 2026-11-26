@@ -5,10 +5,9 @@ if (session_status() == PHP_SESSION_NONE) {
 
 function escribirLog($usuario, $accion, $datos = "") {
     $fecha = date("Y-m-d H:i:s");
-    $ip = $_SERVER['REMOTE_ADDR'] ?? 'desconocida';
-    $linea = "[$fecha] IP: $ip | Usuario: $usuario | Acción: $accion";
+    $linea = "[$fecha] Usuario: $usuario | Acción: $accion";
     if (!empty($datos)) {
-        $linea .= " | Datos introducidos: $datos";
+        $linea .= " | Datos: $datos";
     }
     $linea .= PHP_EOL;
     file_put_contents("log.txt", $linea, FILE_APPEND);
@@ -23,12 +22,10 @@ function comprobarSesion() {
 
 function mostrarCabecera() {
     $usuario = $_SESSION['usuario'] ?? 'Invitado';
-    echo "<div style='background:#333; color:white; padding:10px; margin-bottom:20px; text-align:right;'>";
+    echo "<div class='menu' style='text-align:right; background:#111;'>";
     echo "Usuario: <strong>" . htmlspecialchars($usuario) . "</strong> | ";
     if (isset($_SESSION['usuario'])) {
-        echo "<a href='logout.php' style='color:#ff4d4d;'>Cerrar Sesión</a>";
-    } else {
-        echo "<a href='login.php' style='color:#4dff4d;'>Iniciar Sesión</a>";
+        echo "<a href='logout.php' style='color:#ff6b6b;'>Cerrar Sesión</a>";
     }
     echo "</div>";
 }
