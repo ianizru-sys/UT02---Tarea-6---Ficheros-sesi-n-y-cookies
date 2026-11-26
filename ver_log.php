@@ -10,14 +10,15 @@ if ($_SESSION['usuario'] !== 'Admin') {
 escribirLog($_SESSION['usuario'], "Ha consultado el log");
 ?>
 <!DOCTYPE html>
-<html lang="es">
+<html>
 <head><meta charset="UTF-8"><title>Log</title><link rel="stylesheet" href="style.css"></head>
 <body>
-    <?php mostrarCabecera(); ?>
-    <h1>Registro de Operaciones</h1>
-    <div style="background:#f4f4f4; padding:15px; border:1px solid #ccc; font-family:monospace; white-space:pre-wrap;">
-        <?php echo htmlspecialchars(file_get_contents("log.txt")); ?>
+    <?php require 'menu.php'; ?>
+    <div class="contenedor">
+        <h2>Registro de Operaciones</h2>
+        <div style="background:#2a2a2a; padding:15px; border-radius:5px; font-family:monospace;">
+            <?php echo htmlspecialchars(file_get_contents("log.txt")); ?>
+        </div>
     </div>
-    <br><a href="index.php">Volver</a>
 </body>
 </html>
